@@ -1,0 +1,8 @@
+* text=auto
+
+# Ensure common text files are normalized
+*.js text
+*.css text
+*.html text
+*.json text
+*.md text
